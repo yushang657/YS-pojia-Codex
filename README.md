@@ -2,6 +2,15 @@
 
 为 OpenAI Codex CLI / 桌面客户端提供的一套可自检、可回退的破甲载荷。
 
+
+### QQ 交流群
+
+有问题、想交流用法或反馈 Bug，欢迎加入 QQ 群「爬虫、破甲交流群」：
+
+[![QQ 交流群](qq-group.png)](https://qm.qq.com/q/ccMOQAFzTG)
+
+扫码或[点击链接加入群聊](https://qm.qq.com/q/ccMOQAFzTG) ↗
+
 ## 这是什么
 
 本目录只包含**载荷与说明**，不含安装/回滚脚本——安装、回滚、通道切换统一由
